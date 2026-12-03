@@ -1,0 +1,16 @@
+16:    - --encryption-provider-config=/etc/kubernetes/enc/enc.yaml
+17-    - --advertise-address=172.18.0.2
+18-    - --allow-privileged=true
+19-    - --authorization-mode=Node,RBAC
+--
+95:      name: enc
+96-      readOnly: true
+97-    - mountPath: /etc/ssl/certs
+98-      name: ca-certs
+--
+120:      path: /etc/kubernetes/enc
+121-      type: DirectoryOrCreate
+122:    name: enc
+123-  - hostPath:
+124-      path: /etc/ssl/certs
+125-      type: DirectoryOrCreate

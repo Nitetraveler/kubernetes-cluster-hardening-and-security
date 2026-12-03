@@ -1,0 +1,5 @@
+NAME                                           READY   STATUS    RESTARTS   AGE
+etcd-secure-control-plane                      1/1     Running   0          9m9s
+kube-apiserver-secure-control-plane            1/1     Running   0          9m9s
+kube-controller-manager-secure-control-plane   1/1     Running   0          20s
+kube-scheduler-secure-control-plane            1/1     Running   0          22s

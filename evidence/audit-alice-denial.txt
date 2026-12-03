@@ -1,0 +1,1 @@
+Error from server (Forbidden): secrets "db-creds" is forbidden: User "alice" cannot get resource "secrets" in API group "" in the namespace "shop"

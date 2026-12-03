@@ -1,0 +1,2 @@
+docker.io/falcosecurity/falco:0.45.2
+docker.io/falcosecurity/falcoctl:0.14.3

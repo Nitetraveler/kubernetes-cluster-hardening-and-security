@@ -1,0 +1,1 @@
+autogen-validate-registries autogen-cronjob-validate-registries

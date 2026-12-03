@@ -1,0 +1,3 @@
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+gatekeeper-audit                1/1     1            1           25s
+gatekeeper-controller-manager   1/1     1            1           25s

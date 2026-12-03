@@ -1,0 +1,9 @@
+list pods -n shop                                       expected=yes actual=yes
+get deployments.apps -n shop                            expected=yes actual=yes
+get pods --subresource=log -n shop                      expected=yes actual=yes
+get secrets -n shop                                     expected=no  actual=no 
+create pods -n shop                                     expected=no  actual=no 
+create pods --subresource=exec -n shop                  expected=no  actual=no 
+delete deployments.apps -n shop                         expected=no  actual=no 
+list pods -n kube-system                                expected=no  actual=no 
+PASS: All eight Alice RBAC checks

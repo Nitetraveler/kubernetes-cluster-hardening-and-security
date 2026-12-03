@@ -1,0 +1,61 @@
+{
+    "apiVersion": "constraints.gatekeeper.sh/v1beta1",
+    "kind": "K8sRequiredLabels",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"constraints.gatekeeper.sh/v1beta1\",\"kind\":\"K8sRequiredLabels\",\"metadata\":{\"annotations\":{},\"name\":\"ns-must-have-owner\"},\"spec\":{\"enforcementAction\":\"deny\",\"match\":{\"kinds\":[{\"apiGroups\":[\"\"],\"kinds\":[\"Namespace\"]}]},\"parameters\":{\"labels\":[\"owner\"]}}}\n"
+        },
+        "creationTimestamp": "2026-12-03T12:02:51Z",
+        "generation": 1,
+        "name": "ns-must-have-owner",
+        "resourceVersion": "6584",
+        "uid": "21417e00-6eeb-4966-8c72-754f469021f7"
+    },
+    "spec": {
+        "enforcementAction": "deny",
+        "match": {
+            "kinds": [
+                {
+                    "apiGroups": [
+                        ""
+                    ],
+                    "kinds": [
+                        "Namespace"
+                    ]
+                }
+            ]
+        },
+        "parameters": {
+            "labels": [
+                "owner"
+            ]
+        }
+    },
+    "status": {
+        "auditTimestamp": "2026-12-03T12:03:15Z",
+        "byPod": [
+            {
+                "constraintUID": "21417e00-6eeb-4966-8c72-754f469021f7",
+                "enforced": true,
+                "id": "gatekeeper-audit-78cdfcc9f9-x7cnz",
+                "observedGeneration": 1,
+                "operations": [
+                    "audit",
+                    "mutation-status",
+                    "status"
+                ]
+            },
+            {
+                "constraintUID": "21417e00-6eeb-4966-8c72-754f469021f7",
+                "enforced": true,
+                "id": "gatekeeper-controller-manager-54657846d8-4pbqq",
+                "observedGeneration": 1,
+                "operations": [
+                    "mutation-webhook",
+                    "webhook"
+                ]
+            }
+        ],
+        "totalViolations": 0
+    }
+}

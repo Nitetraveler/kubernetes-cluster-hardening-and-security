@@ -1,0 +1,13 @@
+NAMESPACE            NAME                                           READY   STATUS    RESTARTS   AGE     IP                NODE                   NOMINATED NODE   READINESS GATES
+kube-system          calico-kube-controllers-ddf655445-f574g        1/1     Running   0          5m51s   192.168.129.193   secure-control-plane   <none>           <none>
+kube-system          calico-node-dgzr7                              1/1     Running   0          23s     172.18.0.3        secure-worker          <none>           <none>
+kube-system          calico-node-h7lzt                              1/1     Running   0          22s     172.18.0.2        secure-control-plane   <none>           <none>
+kube-system          coredns-7db6d8ff4d-4q9vw                       1/1     Running   0          5m57s   192.168.129.196   secure-control-plane   <none>           <none>
+kube-system          coredns-7db6d8ff4d-hlz8r                       1/1     Running   0          5m57s   192.168.129.194   secure-control-plane   <none>           <none>
+kube-system          etcd-secure-control-plane                      1/1     Running   0          6m10s   172.18.0.2        secure-control-plane   <none>           <none>
+kube-system          kube-apiserver-secure-control-plane            1/1     Running   0          6m10s   172.18.0.2        secure-control-plane   <none>           <none>
+kube-system          kube-controller-manager-secure-control-plane   1/1     Running   0          6m13s   172.18.0.2        secure-control-plane   <none>           <none>
+kube-system          kube-proxy-5zkvz                               1/1     Running   0          5m56s   172.18.0.3        secure-worker          <none>           <none>
+kube-system          kube-proxy-7bd2h                               1/1     Running   0          5m57s   172.18.0.2        secure-control-plane   <none>           <none>
+kube-system          kube-scheduler-secure-control-plane            1/1     Running   0          6m10s   172.18.0.2        secure-control-plane   <none>           <none>
+local-path-storage   local-path-provisioner-988d74bc-9j98b          1/1     Running   0          5m57s   192.168.129.195   secure-control-plane   <none>           <none>

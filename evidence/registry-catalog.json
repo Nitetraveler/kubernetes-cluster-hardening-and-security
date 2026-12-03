@@ -1,0 +1,6 @@
+{
+  "repositories": [
+    "shop/api",
+    "shop/web"
+  ]
+}

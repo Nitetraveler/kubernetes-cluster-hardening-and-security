@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bad-pod
+  namespace: shop
+spec:
+  hostNetwork: true
+  containers:
+  - name: bad
+    image: nginx:latest
+    securityContext:
+      privileged: true

@@ -1,0 +1,7 @@
+Server:		10.96.0.10
+Address:	10.96.0.10:53
+
+Name:	api.shop.svc.cluster.local
+Address: 10.96.32.52
+
+

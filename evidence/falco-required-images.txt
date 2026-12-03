@@ -1,0 +1,2 @@
+docker.io/falcosecurity/falco-no-driver:0.38.1
+docker.io/falcosecurity/falcoctl:0.8.0

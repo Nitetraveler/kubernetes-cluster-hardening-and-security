@@ -1,0 +1,2 @@
+subject=O = shop-devs, CN = alice
+notAfter=Dec  4 11:20:37 2026 GMT

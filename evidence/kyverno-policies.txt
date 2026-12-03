@@ -1,0 +1,3 @@
+NAME                        ADMISSION   BACKGROUND   VALIDATE ACTION   READY   AGE   MESSAGE
+disallow-latest-tag         true        true         Enforce           True    1s    Ready
+restrict-image-registries   true        true         Enforce           True    2s    Ready

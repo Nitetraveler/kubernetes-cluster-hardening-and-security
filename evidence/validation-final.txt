@@ -1,0 +1,32 @@
+PASS  Setup: Calico running on all nodes
+PASS  Setup: registry reachable
+PASS  T1: scheduler --profiling=false
+PASS  T1: controller-manager --profiling=false
+PASS  T1: kube-bench 1.3.2 and 1.4.1 PASS
+PASS  T2: apiserver has encryption config
+PASS  T2: db-creds encrypted in etcd
+PASS  T2: no plaintext password in etcd
+PASS  T3: alice can list pods in shop
+PASS  T3: alice cannot get secrets
+PASS  T3: alice cannot exec
+PASS  T3: alice cannot read kube-system
+PASS  T3: shop-app SA automount disabled
+PASS  T4: web image signed
+PASS  T4: api image signed
+PASS  T4: kubesec score of bad pod negative
+PASS  T5: shop enforces restricted
+PASS  T5: bad pod rejected
+PASS  T5: web and api available
+PASS  T5: web runs non-root
+PASS  T5: web root fs read-only
+PASS  T6: web -> api allowed
+PASS  T6: rogue -> api blocked
+PASS  T6: outsider -> api blocked
+PASS  T7: Kyverno blocks foreign registry
+PASS  T7: Kyverno blocks :latest
+PASS  T7: Kyverno allows approved image
+PASS  T7: Gatekeeper blocks unlabelled namespace
+PASS  T8: Falco running on both nodes
+PASS  T8: custom Falco rule fired
+----------------------------------------
+Result: 30 passed, 0 failed

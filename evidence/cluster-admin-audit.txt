@@ -1,0 +1,2 @@
+cluster-admin: Group/system:masters
+kubeadm:cluster-admins: Group/kubeadm:cluster-admins

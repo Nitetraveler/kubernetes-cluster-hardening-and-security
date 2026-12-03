@@ -1,0 +1,3 @@
+NAME          READY   STATUS    RESTARTS   AGE   IP                NODE                   NOMINATED NODE   READINESS GATES
+falco-mmkhs   2/2     Running   0          15s   192.168.4.152     secure-worker          <none>           <none>
+falco-ppnpt   2/2     Running   0          14s   192.168.129.200   secure-control-plane   <none>           <none>

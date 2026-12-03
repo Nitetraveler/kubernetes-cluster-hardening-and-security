@@ -1,0 +1,19 @@
+Thu Dec  3 12:12:04 2026: Using deprecated config key 'rules_file' (singular form). Please use new 'rules_files' config key (plural form).
+Thu Dec  3 12:12:04 2026: Falco version: 0.38.1 (x86_64)
+Thu Dec  3 12:12:04 2026: Falco initialized with configuration files:
+Thu Dec  3 12:12:04 2026:    /etc/falco/falco.yaml
+Thu Dec  3 12:12:04 2026: System info: Linux version 7.0.0-1014-aws (buildd@lcy02-amd64-100) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #14~24.04.1-Ubuntu SMP PREEMPT Fri Sep 18 21:24:59 UTC 2026
+Thu Dec  3 12:12:04 2026: Loading rules from file /etc/falco/falco_rules.yaml
+Thu Dec  3 12:12:04 2026: Loading rules from file /etc/falco/rules.d/shop-rules.yaml
+Thu Dec  3 12:12:04 2026: Hostname value has been overridden via environment variable to: secure-worker
+Thu Dec  3 12:12:04 2026: The chosen syscall buffer dimension is: 8388608 bytes (8 MBs)
+Thu Dec  3 12:12:04 2026: Starting health webserver with threadiness 2, listening on 0.0.0.0:8765
+Thu Dec  3 12:12:04 2026: Loaded event sources: syscall
+Thu Dec  3 12:12:04 2026: Enabled event sources: syscall
+Thu Dec  3 12:12:04 2026: Opening 'syscall' source with modern BPF probe.
+Thu Dec  3 12:12:04 2026: One ring buffer every '2' CPUs.
+Thu Dec  3 12:12:06 2026: An error occurred in an event source, forcing termination...
+Events detected: 0
+Rule counts by severity:
+Triggered rules by rule name:
+Error: Initialization issues during scap_init

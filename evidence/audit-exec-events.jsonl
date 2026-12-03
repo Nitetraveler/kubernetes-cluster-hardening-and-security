@@ -1,0 +1,3 @@
+{"user":"kubernetes-admin","pod":"web-5c6cc87ff4-t5lck","level":"RequestResponse","stage":"RequestReceived"}
+{"user":"kubernetes-admin","pod":"web-5c6cc87ff4-t5lck","level":"RequestResponse","stage":"ResponseStarted"}
+{"user":"kubernetes-admin","pod":"web-5c6cc87ff4-t5lck","level":"RequestResponse","stage":"ResponseComplete"}

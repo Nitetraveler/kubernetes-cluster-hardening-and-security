@@ -1,0 +1,3 @@
+PASS: AES-CBC encryption prefix detected
+Encryption prefix: k8s:enc:aescbc:v1:key1:
+Plaintext password occurrences: 0

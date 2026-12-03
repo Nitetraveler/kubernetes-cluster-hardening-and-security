@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#081426"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#38bdf8"/>
+<text x="65" y="65" font-family="Arial,sans-serif" font-size="22" fill="#38bdf8" text-anchor="start">SHOPFAST | KUBERNETES SECURITY LAB</text>
+<text x="65" y="130" font-family="Arial,sans-serif" font-size="44" fill="#f1f5f9" text-anchor="start">Image signing</text>
+<text x="65" y="180" font-family="Arial,sans-serif" font-size="24" fill="#94a3b8" text-anchor="start">Repository-specific signature checks</text>
+<rect x="65" y="220" width="720" height="165" rx="14" fill="#12243b"/>
+<text x="90" y="260" font-family="Arial,sans-serif" font-size="23" fill="#94a3b8" text-anchor="start">Web signature</text>
+<text x="90" y="312" font-family="Arial,sans-serif" font-size="38" fill="#34d399" text-anchor="start">VERIFIED</text>
+<text x="90" y="353" font-family="Arial,sans-serif" font-size="20" fill="#f1f5f9" text-anchor="start">Cosign public key</text>
+<rect x="815" y="220" width="720" height="165" rx="14" fill="#12243b"/>
+<text x="840" y="260" font-family="Arial,sans-serif" font-size="23" fill="#94a3b8" text-anchor="start">API signature</text>
+<text x="840" y="312" font-family="Arial,sans-serif" font-size="38" fill="#34d399" text-anchor="start">VERIFIED</text>
+<text x="840" y="353" font-family="Arial,sans-serif" font-size="20" fill="#f1f5f9" text-anchor="start">Cosign public key</text>
+<rect x="65" y="405" width="720" height="165" rx="14" fill="#12243b"/>
+<text x="90" y="445" font-family="Arial,sans-serif" font-size="23" fill="#94a3b8" text-anchor="start">Unsigned API test</text>
+<text x="90" y="497" font-family="Arial,sans-serif" font-size="38" fill="#34d399" text-anchor="start">REJECTED</text>
+<text x="90" y="538" font-family="Arial,sans-serif" font-size="20" fill="#f1f5f9" text-anchor="start">Before signing</text>
+<rect x="815" y="405" width="720" height="165" rx="14" fill="#12243b"/>
+<text x="840" y="445" font-family="Arial,sans-serif" font-size="23" fill="#94a3b8" text-anchor="start">Transparency log</text>
+<text x="840" y="497" font-family="Arial,sans-serif" font-size="38" fill="#34d399" text-anchor="start">LAB EXCEPTION</text>
+<text x="840" y="538" font-family="Arial,sans-serif" font-size="20" fill="#f1f5f9" text-anchor="start">Offline lab verification</text>
+<rect x="65" y="805" width="1470" height="2" rx="0" fill="#94a3b8"/>
+<text x="65" y="842" font-family="Arial,sans-serif" font-size="18" fill="#94a3b8" text-anchor="start">Evidence: cosign-web-final-verification.json; cosign-api-final-verification.json</text>
+<text x="65" y="875" font-family="Arial,sans-serif" font-size="21" fill="#38bdf8" text-anchor="start">Author: Tariq Hussain</text>
+<text x="1535" y="875" font-family="Arial,sans-serif" font-size="20" fill="#94a3b8" text-anchor="end">19 / 30</text>
+</svg>

@@ -1,0 +1,8 @@
+uid=101(nginx) gid=101(nginx) groups=101(nginx)
+PASS: Non-root UID 101
+touch: /etc/hacked: Read-only file system
+command terminated with exit code 1
+PASS: Root filesystem write rejected
+PASS: ServiceAccount token absent
+<title>Welcome to nginx!</title>
+PASS: Web-to-API communication

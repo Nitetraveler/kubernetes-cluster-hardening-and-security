@@ -1,0 +1,5 @@
+NAME                       POD-SELECTOR   AGE
+allow-dns-egress           <none>         29s
+allow-web-egress-to-api    app=web        13s
+allow-web-to-api-ingress   app=api        13s
+default-deny-all           <none>         29s

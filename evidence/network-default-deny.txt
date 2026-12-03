@@ -1,0 +1,3 @@
+shop/web     -> api          BLOCKED
+shop/rogue   -> api          BLOCKED
+outsider/probe -> api        BLOCKED
